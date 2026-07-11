@@ -1,0 +1,12 @@
+{
+    "title": "Student",
+    "description": "Schema about studnet",
+    "type": "object",
+    "properties": {
+        "name": "string",
+        "age": "integer"
+    },
+    "required": [
+        "name"
+    ]
+}

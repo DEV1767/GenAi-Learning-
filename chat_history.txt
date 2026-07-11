@@ -1,0 +1,8 @@
+Human: Hi
+AI: Hello! How can I help you today?
+
+Human: I ordered a laptop a week ago.
+AI: Could you please share your order ID?
+
+Human: My order ID is ORD12345.
+AI: Thank you. Your order has been shipped and is expected to arrive tomorrow.
